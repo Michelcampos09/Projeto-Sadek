@@ -13,7 +13,7 @@ function Owners() {
   return (
     <div className="owners">
       <figure className="owners-media">
-        <div className="owners-image-frame revelar-foto">
+        <div className="owners-image-frame">
           <img
             src={donosFamilia}
             alt="Os donos reunidos em frente ao forno do restaurante"

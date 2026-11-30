@@ -62,7 +62,7 @@ function History() {
             </div>
             <div className="timeline-media">
               <img
-                className="timeline-image revelar-foto"
+                className="timeline-image"
                 src={imagens[index].src}
                 alt={imagens[index].alt}
                 loading="lazy"

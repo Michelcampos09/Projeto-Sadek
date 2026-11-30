@@ -92,7 +92,7 @@ export function Restaurante({ variante, dados, imagens, ariaGaleria }) {
         onKeyDown={lidarKeyDownGaleria}
       >
         <div
-          className="restaurante-galeria-quadro revelar-foto"
+          className="restaurante-galeria-quadro"
           onTouchStart={lidarTouchStart}
           onTouchEnd={lidarTouchEnd}
         >

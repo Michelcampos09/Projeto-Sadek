@@ -130,35 +130,6 @@ body::before {
   font-weight: 400;
 }
 
-/* Seção 5.7: revelação suave das fotos ao entrar na tela.
-   Por padrão a foto fica 100% visível (acessibilidade, print, busca e fallback sem JS).
-   Usamos opacity + transform em vez de clip-path: inset(100% 0 0 0) porque o recorte
-   100% zera a área de interseção do elemento e impede o IntersectionObserver e o
-   loading="lazy" de dispararem no navegador. */
-.revelar-foto {
-  opacity: 1;
-  transform: none;
-  transition:
-    opacity 650ms cubic-bezier(0.2, 0.7, 0.2, 1),
-    transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-/* A animação só é ativada com scripts e sem preferência de movimento reduzido */
-@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  html.js .revelar-foto:not(.revelada) {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-}
-
-@media print, (prefers-reduced-motion: reduce) {
-  .revelar-foto {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-  }
-}
-
 /* Seção 5.7: transição suave entre páginas (navegação entre documentos). Navegadores sem suporte ignoram a regra */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition {
