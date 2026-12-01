@@ -1,13 +1,13 @@
 import { dadosDoSite } from "../../data/conteudo";
-import imagemArabe from "../../assets/history-arabe.jpg";
+import imagemArabe from "../../assets/history-arabe.webp";
+import imagemForno from "../../assets/history-forno.jpg";
 import imagemRestaurante from "../../assets/history-restaurante.jpg";
-import imagemItaliano from "../../assets/history-italiano.jpg";
 import "./history.css";
 
 const imagens = [
-  { src: imagemArabe, alt: "Prato grelhado árabe com acompanhamentos" },
+  { src: imagemArabe, alt: "Fachada e área externa da Sahtein Rotisseria em Itaipu" },
+  { src: imagemForno, alt: "Entrada e salão do Forno Sahtein em Itaipu" },
   { src: imagemRestaurante, alt: "Mesa posta para receber clientes no restaurante" },
-  { src: imagemItaliano, alt: "Prato da culinária italiana preparado na casa" },
 ];
 
 const CAPITULOS = ["I", "II", "III"];
