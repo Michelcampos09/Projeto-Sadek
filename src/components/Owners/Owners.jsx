@@ -1,5 +1,5 @@
 import { dadosDoSite } from "../../data/conteudo";
-import donosFamilia from "../../assets/donos-familia.jpg";
+import donosFamilia from "../../assets/donos-familia.webp";
 import "./Owners.css";
 
 function Owners() {

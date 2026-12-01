@@ -1,5 +1,5 @@
 import { dadosDoSite } from "../../data/conteudo";
-import fotoFundo1 from "../../assets/fotoFundo1.jpg";
+import fotoFundo1 from "../../assets/fotoFundo1.webp";
 import "./Hero.css";
 
 function Hero() {
